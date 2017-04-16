@@ -24,6 +24,10 @@ PopupMenu(String title, String subtitle, Array items, Number itemLimit)
 
 — adds a xy grid control to the bottom of a menu. InitalX and InitalY in a range from 0.0 to 1.0
 
+`Style(String className)`
+
+— adds one additional header style
+
 ### Methods
 
 `currentItem()`
