@@ -44,6 +44,11 @@ PopupMenu(String title, String subtitle, Array items, Number itemLimit)
 
 — changes current selected item in colorpicker block
 
+`nextSelectionItem`
+`prevSelectionItem`
+
+— changes current item in selection control
+
 `setGridXY(Number x, Number y)`
 
 — sets x,y position of point in xy grid block. x and y should be in range of 0.0 - 1.0
