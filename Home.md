@@ -6,27 +6,33 @@ Main class. Represents a single menu.
 PopupMenu(String title, String subtitle, Array items, Number itemLimit)
 ```
 
-### Modular methods (can be called only once on initialization):
+### Modular methods (can be called only once on initialization)
 
-`Stats(Array stats)`
+>```js
+>Stats(Array stats)
+>```
+> adds statistics to the bottom of a menu. Array consists of `MenuStatItem`
 
-— adds statistics to the bottom of a menu. Array consists of `MenuStatItem`
+>```js
+>Slider(String name, String units, Number initalValue)
+>```
+> adds a fullwidth bar to the bottom of a menu. Inital value is in range from 0 to 100
 
-`Slider(String name, String units, Number initalValue)`
+>```js
+>ColorPicker(String name, Array colors)
+>```
+> adds a color selector to the bottom of a menu. Array consists of hex color strings
 
-— adds a fullwidth bar to the bottom of a menu. Inital value is in range from 0 to 100
+>```js
+>XYGrid(Number initalX, Number initalY, String top, String bottom, String left, String right)
+>```
+> adds a xy grid control to the bottom of a menu. InitalX and InitalY in a range from 0.0 to 1.0
 
-`ColorPicker(String name, Array colors)`
+>```js
+>Style(String className)
+>```
+> adds one additional header style
 
-— adds a color selector to the bottom of a menu. Array consists of hex color strings
-
-`XYGrid(Number initalX, Number initalY, String top, String bottom, String left, String right)`
-
-— adds a xy grid control to the bottom of a menu. InitalX and InitalY in a range from 0.0 to 1.0
-
-`Style(String className)`
-
-— adds one additional header style
 
 ### Methods
 
@@ -96,27 +102,32 @@ MenuItem(String name, String/Array value, String help)
 
 If value is an array then a menu item becomes selection item
 
-### Modular methods
+### Modular methods (can be called only once on initialization)
 
-`Click(function callback)`
+>```js
+>Click(function callback)
+>```
+>For click event
 
-— For click event
+>```js
+>SelectionChanged(function callback)
+>```
+>Only for selection item. Fires when selection item changes it's index
 
-`SelectionChanged(function callback)`
+>```js
+>Back()
+>```
+>When item clicked a menu returns to previous menu
 
-— Only for selection item. Fires when selection item changes it's index
+>```js
+>Style(String style)
+>```
+>Adds additional classes to menu item
 
-`Back()`
-
-— When item clicked a menu returns to previous menu
-
-`Style(String style)`
-
-— Adds additional classes to menu item
-
-`Submenu(PopupMenu menu)`
-
-— When item is clicked it opens submenu
+>```js
+>Submenu(PopupMenu menu)
+>```
+>When item is clicked it opens submenu
 
 # MenuStatItem
 
