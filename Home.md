@@ -44,8 +44,9 @@ PopupMenu(String title, String subtitle, Array items, Number itemLimit)
 
 — changes current selected item in colorpicker block
 
-`nextSelectionItem`
-`prevSelectionItem`
+`nextSelectionItem()`
+
+`prevSelectionItem()`
 
 — changes current item in selection control
 
