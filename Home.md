@@ -50,7 +50,7 @@ PopupMenu(String title, String subtitle, Array items, Number itemLimit)
 
 — returns statistics data with specified index
 
-`getStatByName(String name`
+`getStatByName(String name)`
 
 — returns statistics data with specified name
 
