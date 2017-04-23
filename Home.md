@@ -33,6 +33,12 @@ PopupMenu(String title, String subtitle, Array items, Number itemLimit)
 >```
 > adds one additional header style
 
+>```js
+>ActiveItemChanged(function callback)
+>// Callback: function(Number index) { }
+>```
+>fires when selected item changes
+
 
 ### Methods
 
@@ -106,11 +112,13 @@ If value is an array then a menu item becomes selection item
 
 >```js
 >Click(function callback)
+>// Callback: function() { }
 >```
 >For click event
 
 >```js
 >SelectionChanged(function callback)
+>// Callback: function(Number index, String name) { }
 >```
 >Only for selection item. Fires when selection item changes it's index
 
