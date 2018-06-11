@@ -112,7 +112,7 @@ If value is an array then a menu item becomes selection item
 
 >```js
 >Click(function callback)
->// Callback: function() { }
+>// Callback: function(Number index) { }
 >```
 >For click event
 
